@@ -1,0 +1,6 @@
+CREATE DATABASE SESSION06_BAI02;
+USE SESSION06_BAI02;
+
+SELECT hotel_id, MIN(price_per_night)
+FROM Rooms
+GROUP BY hotel_id;
